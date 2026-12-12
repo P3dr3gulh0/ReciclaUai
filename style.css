@@ -1,0 +1,139 @@
+:root {
+            --verde-escuro: #14532D;
+            --verde-medio: #228B22;
+            --verde-claro: #DCFCE7;
+            --verde-destaque: #10B981;
+            --fundo: #F7FBF7;
+        }
+
+        body {
+            background-color: var(--fundo);
+            font-family: Arial, sans-serif;
+        }
+
+        /* NAVBAR */
+        .navbar {
+            background-color: white;
+            padding: 18px 0;
+        }
+
+        .navbar-brand {
+            color: var(--verde-escuro);
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        .navbar-brand i {
+            color: var(--verde-destaque);
+        }
+
+        .nav-link {
+            color: #444;
+            font-weight: 500;
+        }
+
+        .nav-link:hover {
+            color: var(--verde-medio);
+        }
+
+        .btn-verde {
+            background-color: var(--verde-escuro);
+            color: white;
+            border-radius: 8px;
+            padding: 10px 22px;
+        }
+
+        .btn-verde:hover {
+            background-color: var(--verde-destaque);
+            color: white;
+        }
+
+        /* HERO */
+        .hero {
+            background: linear-gradient(120deg, #14532D, #228B22);
+            color: white;
+            padding: 90px 0;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            font-weight: bold;
+        }
+
+        .hero p {
+            font-size: 18px;
+            color: #E0F2E9;
+        }
+
+        .hero-icon {
+            font-size: 180px;
+            color: #BBF7D0;
+            text-align: center;
+        }
+
+        /* SEÇÕES */
+        .titulo {
+            color: var(--verde-escuro);
+            font-weight: bold;
+        }
+
+        .card-recurso {
+            border: none;
+            border-radius: 15px;
+            padding: 25px;
+            height: 100%;
+            transition: 0.3s;
+            box-shadow: 0 4px 15px #00000008;
+        }
+
+        .card-recurso:hover {
+            transform: translateY(-6px);
+        }
+
+        .icone {
+            background-color: var(--verde-claro);
+            color: var(--verde-escuro);
+            width: 65px;
+            height: 65px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 15px;
+            font-size: 28px;
+            margin-bottom: 18px;
+        }
+
+        .como-funciona {
+            background-color: var(--verde-claro);
+            padding: 65px 0;
+        }
+
+        .passo {
+            background: white;
+            border-radius: 15px;
+            padding: 25px;
+            height: 100%;
+        }
+
+        /* RODAPÉ */
+        footer {
+            background-color: var(--verde-escuro);
+            color: white;
+            padding: 35px 0;
+        }
+
+        @media (max-width: 768px) {
+            .hero {
+                text-align: center;
+                padding: 60px 0;
+            }
+
+            .hero h1 {
+                font-size: 36px;
+            }
+
+            .hero-icon {
+                font-size: 110px;
+                margin-top: 30px;
+            }
+        }
