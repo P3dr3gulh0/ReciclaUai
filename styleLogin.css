@@ -11,9 +11,24 @@
 }
 
 
-body {
+corDefundoPrincipal{
     background-color: var(--branco);
     color: var(--amarelo);
     font-family: Arial, sans-serif;
+}
+corDeTextoPrincipal{
+
+}
+
+corDeTexto{
+    
+}
+
+corButao{
+
+}
+
+corButao:hover{
+
 }
 
