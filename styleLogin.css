@@ -1,0 +1,19 @@
+:root {
+    /* Paleta de cores */
+    --branco: #F7FBF7;
+    --amareloClaro: #FDE68A;
+    --amarelo: #FACC15;
+    --verde: #10B981;
+    --verde-light: #DCFCE7;
+    --verde-hover: #166534;
+    --verde-medium: #228B22;
+    --verde-dark: #14532D;
+}
+
+
+body {
+    background-color: var(--branco);
+    color: var(--amarelo);
+    font-family: Arial, sans-serif;
+}
+
