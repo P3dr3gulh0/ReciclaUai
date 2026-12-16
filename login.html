@@ -18,12 +18,10 @@
     <main class="md:container">
         <section class="d-flex justify-content-center align-items-center min-vh-100">
             <div class="d-flex gap-3">
-                <button type="button" class="btn-solid" data-bs-toggle="dialog"
-                    data-bs-target="#cadastro">
+                <button type="button" class="btn-solid" data-bs-toggle="dialog" data-bs-target="#cadastro">
                     Cadastrar
                 </button>
-                <button type="button" class="btn-solid" data-bs-toggle="dialog"
-                    data-bs-target="#login">Login</button>
+                <button type="button" class="btn-solid" data-bs-toggle="dialog" data-bs-target="#login">Login</button>
             </div>
         </section>
     </main>
@@ -33,26 +31,26 @@
         <dialog class="dialog dialog-slide-up" id="cadastro" aria-labelledby="slideUpDialogLabel">
             <div class="dialog-header">
                 <h1 class="dialog-title" id="slideUpDialogLabel">Criar Conta</h1>
-                <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close"></button>
+                <button type="button" class="btn-close" data-bs-dismiss="dialog"></button>
             </div>
             <div class="dialog-body">
                 <form>
                     <div class="mb-3">
-                        <label for="exampleInputEmail1" class="form-label">Digite seu nome</label>
-                        <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+                        <label for="cadastroNome" class="form-label">Digite seu nome</label>
+                        <input type="text" class="form-control" id="cadastroNome">
                     </div>
                     <div class="mb-3">
-                        <label for="exampleInputEmail1" class="form-label">Digite seu CPF</label>
-                        <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+                        <label for="cadastroCPF" class="form-label">Digite seu CPF</label>
+                        <input type="text" class="form-control" id="cadastroCPF">
                     </div>
                     <div class="mb-3">
-                        <label for="exampleInputEmail1" class="form-label">Digite seu Email</label>
-                        <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+                        <label for="cadastroEmail" class="form-label">Digite seu Email</label>
+                        <input type="email" class="form-control" id="cadastroEmail">
                     </div>
 
                     <div class="mb-3">
-                        <label for="exampleInputPassword1" class="form-label">Digite uma senha</label>
-                        <input type="password" class="form-control" id="exampleInputPassword1">
+                        <label for="cadastroSenha" class="form-label">Digite uma senha</label>
+                        <input type="password" class="form-control" id="cadastroSenha">
                     </div>
 
                     <button type="submit" class="btn-solid theme-primary">Cadastrar</button>
@@ -65,17 +63,17 @@
         <dialog class="dialog dialog-slide-up" id="login" aria-labelledby="slideUpDialogLabel">
             <div class="dialog-header">
                 <h1 class="dialog-title" id="slideUpDialogLabel">Fazer Login</h1>
-                <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close"></button>
+                <button type="button" class="btn-close" data-bs-dismiss="dialog"></button>
             </div>
             <div class="dialog-body">
-                <form>
+                <form id="formLogin">
                     <div class="mb-3">
-                        <label for="exampleInputEmail1" class="form-label">Digite seu email</label>
-                        <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+                        <label for="loginEmail" class="form-label">Digite seu email</label>
+                        <input type="email" class="form-control" id="loginEmail">
                     </div>
                     <div class="mb-3">
-                        <label for="exampleInputPassword1" class="form-label">Digite uma senha</label>
-                        <input type="password" class="form-control" id="exampleInputPassword1">
+                        <label for="loginSenha" class="form-label">Digite uma senha</label>
+                        <input type="password" class="form-control" id="loginSenha">
                     </div>
 
                     <button type="submit" class="btn-solid theme-primary">Entrar</button>
@@ -83,7 +81,7 @@
             </div>
         </dialog>
     </section>
-
+    <script src="loginScript.js"></script>
     <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+"
         crossorigin="anonymous"></script>
