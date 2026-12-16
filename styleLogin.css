@@ -1,3 +1,4 @@
+
 :root {
     /* Paleta de cores */
     --branco: #F7FBF7;
@@ -11,24 +12,61 @@
 }
 
 
-corDefundoPrincipal{
+.corDeFundoPrincipal {
     background-color: var(--branco);
+}
+.corDeFundoVerdePrincipal {
+    background-color: var(--verde-dark);
+}
+.corDeFundoVerde {
+    background-color: var(--verde-medium);
+}
+
+.corDeFundoAmarelo {
+    background-color: var(--amareloClaro);
+}
+
+.corDeTextoPrincipal {
     color: var(--amarelo);
+}
+
+.corDeTexto {
+    color: var(--amareloClaro);
+}
+
+.corDeTextoClaro {
+    color: var(--branco);
+}
+
+.corDeTextoDestaque {
+    font-weight: bold;
+}
+
+.corBotao {
+    background-color: var(--verde-dark);
+    color: var(--amarelo);
+
     font-family: Arial, sans-serif;
-}
-corDeTextoPrincipal{
-
-}
-
-corDeTexto{
-    
+    font-size: 1rem;
+    font-weight: bold;
 }
 
-corButao{
-
+.corBotao:hover {
+    background-color: var(--verde-hover);
 }
 
-corButao:hover{
+/* BORDAS */
 
+.bordaArredondada {
+    border-radius: 12px;
 }
 
+.bordaGrande {
+    border-radius: 20px;
+}
+
+/* SOMBRAS */
+
+.sombraPadrao {
+    box-shadow: 0 4px 15px rgba(20, 83, 45, 0.12);
+}
