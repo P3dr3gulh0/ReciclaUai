@@ -4,7 +4,13 @@ const usuario = {
     email: "maria123@gmail.com",
     senha: "1234"
 };
+const formCadastro = document.getElementById("formCadastro");
 
+formCadastro.addEventListener("submit", (event)=>{
+    alert("Usuario cadastrado com Sucesso (placebo)")
+    window.location.href = "perfil.hmtl"
+
+})git add
 // Captura os elementos Login
 const formLogin = document.getElementById("formLogin");
 const emailInput = document.getElementById("loginEmail");
