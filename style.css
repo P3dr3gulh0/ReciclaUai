@@ -278,3 +278,55 @@ section.py-5 {
     padding-left: 24px;
     padding-right: 24px;
 }
+
+
+/* MODAIS RECICLAUAI */
+
+.modal-recicla {
+    background-color: #FFD84D;
+    color: #176B3A;
+    border: 3px solid #176B3A;
+    border-radius: 18px;
+}
+
+.modal-recicla .modal-header {
+    border-bottom: 2px solid #176B3A;
+}
+
+.modal-recicla .modal-title {
+    color: #176B3A;
+    font-size: 23px;
+}
+
+.modal-recicla .modal-body {
+    color: #176B3A;
+    font-size: 16px;
+    line-height: 1.8;
+    padding: 25px;
+}
+
+.modal-recicla .modal-body h5 {
+    margin-bottom: 15px;
+}
+
+.modal-recicla .modal-body p {
+    text-align: justify;
+}
+
+.modal-recicla .btn-close {
+    opacity: 1;
+}
+
+.btn-fechar {
+    background-color: #176B3A;
+    color: #FFD84D;
+    font-weight: bold;
+    border-radius: 8px;
+    padding: 9px 25px;
+    border: 2px solid #176B3A;
+}
+
+.btn-fechar:hover {
+    background-color: #0F4F2A;
+    color: #ffffff;
+}
